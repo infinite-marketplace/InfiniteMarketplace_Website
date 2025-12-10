@@ -11,7 +11,6 @@ const Navigation = () => {
     { name: "Home", path: "/" },
     { name: "Services", path: "#services" },
     { name: "Case Studies", path: "#case-studies" },
-    { name: "Blogs", path: "#blogs" },
   ];
 
   return (
@@ -21,7 +20,9 @@ const Navigation = () => {
           {/* Logo */}
           <div className="flex items-center gap-3">
             <img src={logo} alt="Infinite-Marketplace" className="h-12 w-12" />
-            <span className="text-xl font-bold text-primary">Infinite-Marketplace</span>
+            <span className="text-xl font-bold text-primary">
+              Infinite-Marketplace
+            </span>
           </div>
 
           {/* Desktop Navigation */}
@@ -39,10 +40,14 @@ const Navigation = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Button 
-              size="lg" 
+            <Button
+              size="lg"
               className="fill-button bg-primary hover:bg-primary/90"
-              onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+              onClick={() =>
+                document
+                  .getElementById("contact")
+                  ?.scrollIntoView({ behavior: "smooth" })
+              }
             >
               <span>LET'S TALK</span>
             </Button>
@@ -70,12 +75,14 @@ const Navigation = () => {
                 {item.name}
               </a>
             ))}
-            <Button 
-              size="lg" 
+            <Button
+              size="lg"
               className="w-full fill-button bg-primary"
               onClick={() => {
                 setIsMobileMenuOpen(false);
-                document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+                document
+                  .getElementById("contact")
+                  ?.scrollIntoView({ behavior: "smooth" });
               }}
             >
               <span>LET'S TALK</span>
